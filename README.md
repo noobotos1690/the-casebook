@@ -100,6 +100,19 @@ You can also talk to it in plain words, for example *"Compare how Sherlock and J
 
 No Claude Code? Paste [`crossover/persona-prompt.md`](crossover/persona-prompt.md) into any AI chat instead.
 
+## Voice calls
+
+You can also talk to the two detectives out loud, in any AI app that has voice calls. This is how it's meant to work:
+
+1. Start a voice call and ask for one of them, for example *"Let me talk to Sherlock"* or *"Put Jane on."*
+2. **Sherlock** answers with a British English voice and a crisp, British way of speaking.
+3. **Jane** answers with an American English voice and a relaxed, easygoing way of speaking.
+4. Ask for the other one at any time and the AI switches voice and manner. Ask for both and it plays them in turn, like the [crossover](crossover/README.md) dialogues.
+
+It depends on the voices your app offers. Where there's no exact match, the AI should pick the closest one; for example, if the app has no American voice, a Canadian English voice is a good stand-in for Jane. Some apps can't change voice in the middle of a call at all, and then only the manner of speaking changes. No promises: this is a fun way to use the casebooks, not a feature any app guarantees.
+
+The voices are generic accents. They are not imitations of any actor's voice, and the words are always original, never lines from the shows.
+
 ## How to use it
 
 1. **Watch first, read after.** Watch an episode, pause before the reveal, say your guess out loud, then read the file and compare.
