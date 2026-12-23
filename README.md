@@ -23,6 +23,8 @@ the-casebook/
 ├── NOTICE.md              fan-project notice and terms of use
 ├── CONTRIBUTORS.md        who made this, including the AI contributor
 ├── CONTRIBUTING.md        how to add or fix content
+├── CLAUDE.md              rules for Claude Code and other AI agents
+├── .claude/commands/      /crossover and /new-episode slash commands
 ├── sherlock-casebook/
 │   ├── README.md          episode list and how to use it
 │   ├── methods.md         15 recurring techniques, linked to episodes
@@ -46,6 +48,43 @@ the-casebook/
 **3. The crossover makes the two methods talk.** Sherlock reasons from traces on objects; Jane reasons from how people react. Each dialogue picks a pair of cases, lets the two detectives compare how they'd handle them, and ends with a short summary and an exercise.
 
 **4. The persona prompt lets you continue the conversation.** Paste [persona-prompt.md](crossover/persona-prompt.md) into any AI assistant, give it a case (an episode file from here, or your own mystery), and it writes a new conversation between the two, in original words.
+
+## Use it with Claude Code
+
+This repo is set up so [Claude Code](https://claude.com/claude-code), Anthropic's coding agent, can read it, run the crossover and extend the casebooks for you.
+
+- [`CLAUDE.md`](CLAUDE.md) tells Claude Code the house rules: own words only, no invented plot facts, the file layouts and the two detectives' voices.
+- [`.claude/commands/`](.claude/commands) holds two ready-made slash commands.
+
+**1. Get the repo and open Claude Code in it**
+
+```bash
+git clone https://github.com/noobotos1690/the-casebook.git
+cd the-casebook
+claude
+```
+
+**2. Have Sherlock and Jane talk about any case**
+
+```text
+/crossover sherlock-casebook/episodes/s02e02-the-hounds-of-baskerville.md and mentalist-casebook/episodes/s01e18-russet-potatoes.md
+```
+
+Claude Code reads the persona prompt and both episode files, writes a new numbered dialogue in `crossover/dialogues/`, and adds it to the crossover table. You can also give it a method ("the trap") or your own mystery ("someone keeps eating my lunch at work").
+
+**3. Add or fix an episode**
+
+```text
+/new-episode mentalist s01e19 A Dozen Red Roses
+```
+
+It copies the layout of the neighbouring files, checks the plot against public sources, and updates the README table and the methods guide.
+
+**4. Just ask**
+
+You can talk to it in plain words too, for example *"Compare how Sherlock and Jane use memory techniques, with episode links"* or *"Make a Bangla version of the Sherlock methods guide"*. Review the changes, then commit and open a pull request.
+
+No Claude Code? Paste [`crossover/persona-prompt.md`](crossover/persona-prompt.md) into any AI chat instead.
 
 ## How to use it
 
