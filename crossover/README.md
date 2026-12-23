@@ -17,7 +17,7 @@ These are **not** scenes from either show and they don't claim to be canon. They
 
 ## Make your own
 
-[persona-prompt.md](persona-prompt.md) is a ready-to-paste prompt that has an AI assistant play both detectives on any case you give it. Good results are welcome as pull requests (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
+[persona-prompt.md](persona-prompt.md) is a ready-to-paste prompt that has an AI assistant play both detectives on any case you give it. In Claude Code, the [crossover skill](../.claude/skills/crossover/SKILL.md) does the same and saves the result here. Good results are welcome as pull requests (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
 
 ## The two methods in one table
 

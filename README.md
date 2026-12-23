@@ -24,7 +24,8 @@ the-casebook/
 ├── CONTRIBUTORS.md        who made this, including the AI contributor
 ├── CONTRIBUTING.md        how to add or fix content
 ├── CLAUDE.md              rules for Claude Code and other AI agents
-├── .claude/commands/      /crossover and /new-episode slash commands
+├── .claude/skills/        sherlock, jane and crossover skills
+├── .claude/commands/      /new-episode slash command
 ├── sherlock-casebook/
 │   ├── README.md          episode list and how to use it
 │   ├── methods.md         15 recurring techniques, linked to episodes
@@ -51,10 +52,18 @@ the-casebook/
 
 ## Use it with Claude Code
 
-This repo is set up so [Claude Code](https://claude.com/claude-code), Anthropic's coding agent, can read it, run the crossover and extend the casebooks for you.
+This repo is set up so [Claude Code](https://claude.com/claude-code), Anthropic's coding agent, can read it, play the detectives and extend the casebooks for you.
 
 - [`CLAUDE.md`](CLAUDE.md) tells Claude Code the house rules: own words only, no invented plot facts, the file layouts and the two detectives' voices.
-- [`.claude/commands/`](.claude/commands) holds two ready-made slash commands.
+- [`.claude/skills/`](.claude/skills) holds three skills, one for each part of the repo:
+
+| Skill | Draws on | What it does |
+|---|---|---|
+| [`sherlock`](.claude/skills/sherlock/SKILL.md) | `sherlock-casebook/` | Explains any episode, deduces on your own puzzle step by step, teaches a method, quizzes you |
+| [`jane`](.claude/skills/jane/SKILL.md) | `mentalist-casebook/` | Explains any episode, reads a situation the way Jane would, teaches a method, walks the Red John story |
+| [`crossover`](.claude/skills/crossover/SKILL.md) | both casebooks + `crossover/` | Writes a new conversation between Sherlock and Jane and adds it to the crossover |
+
+Claude Code picks the right skill from what you ask, or you can call one by name with a slash.
 
 **1. Get the repo and open Claude Code in it**
 
@@ -64,15 +73,22 @@ cd the-casebook
 claude
 ```
 
-**2. Have Sherlock and Jane talk about any case**
+**2. Ask Sherlock or Jane**
+
+```text
+/sherlock How did he know the woman in pink had a suitcase?
+/jane What would Jane watch for if someone at work keeps "losing" the office keys?
+```
+
+**3. Have them talk to each other**
 
 ```text
 /crossover sherlock-casebook/episodes/s02e02-the-hounds-of-baskerville.md and mentalist-casebook/episodes/s01e18-russet-potatoes.md
 ```
 
-Claude Code reads the persona prompt and both episode files, writes a new numbered dialogue in `crossover/dialogues/`, and adds it to the crossover table. You can also give it a method ("the trap") or your own mystery ("someone keeps eating my lunch at work").
+The crossover skill reads the persona prompt and both episode files, writes a new numbered dialogue in `crossover/dialogues/`, and adds it to the crossover table. You can also give it a method ("the trap") or your own mystery ("someone keeps eating my lunch at work").
 
-**3. Add or fix an episode**
+**4. Add or fix an episode**
 
 ```text
 /new-episode mentalist s01e19 A Dozen Red Roses
@@ -80,9 +96,7 @@ Claude Code reads the persona prompt and both episode files, writes a new number
 
 It copies the layout of the neighbouring files, checks the plot against public sources, and updates the README table and the methods guide.
 
-**4. Just ask**
-
-You can talk to it in plain words too, for example *"Compare how Sherlock and Jane use memory techniques, with episode links"* or *"Make a Bangla version of the Sherlock methods guide"*. Review the changes, then commit and open a pull request.
+You can also talk to it in plain words, for example *"Compare how Sherlock and Jane use memory techniques, with episode links"*. Review the changes, then commit and open a pull request.
 
 No Claude Code? Paste [`crossover/persona-prompt.md`](crossover/persona-prompt.md) into any AI chat instead.
 
