@@ -8,7 +8,7 @@ Then it puts the two in the same room. In the [crossover](crossover/README.md), 
 
 > Unofficial, non-commercial fan project. Not affiliated with or endorsed by the BBC, Hartswood Films, CBS, Warner Bros. or the Conan Doyle Estate. Everything is written in our own words: no transcripts, scripts or images. See [NOTICE.md](NOTICE.md).
 
-> **Snapshot, not maintained.** This repo is a snapshot of The Casebook as of 23 December 2026. It is not maintained after that date: issues, pull requests and fixes may not get an answer, and nothing here will be kept up to date. Fork it and build on it freely, but check things for yourself.
+> **Free for a limited time.**
 
 ## What's inside
 
