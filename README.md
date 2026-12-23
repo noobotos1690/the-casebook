@@ -34,6 +34,8 @@ the-casebook/
 │   ├── README.md          episode list by season, Red John reading order
 │   ├── methods.md         13 recurring techniques, linked to episodes
 │   └── episodes/          one file per episode
+├── docs/
+│   └── context-with-sherlock-and-jane.md
 └── crossover/
     ├── README.md          the dialogues and a side-by-side table
     ├── persona-prompt.md  paste into any AI to run the two detectives
@@ -97,6 +99,10 @@ The crossover skill reads the persona prompt and both episode files, writes a ne
 It copies the layout of the neighbouring files, checks the plot against public sources, and updates the README table and the methods guide.
 
 You can also talk to it in plain words, for example *"Compare how Sherlock and Jane use memory techniques, with episode links"*. Review the changes, then commit and open a pull request.
+
+**5. Fix context problems in your own projects**
+
+When a long Claude Code session fills up, Sherlock can read your `/context` output and Jane can fix the habits behind it. [docs/context-with-sherlock-and-jane.md](docs/context-with-sherlock-and-jane.md) walks through it with three ready prompts (focused compact, handover to a fresh session, lean setup per project) and a worked example on a class routine app.
 
 No Claude Code? Paste [`crossover/persona-prompt.md`](crossover/persona-prompt.md) into any AI chat instead.
 
