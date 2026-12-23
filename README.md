@@ -8,13 +8,15 @@ Then it puts the two in the same room. In the [crossover](crossover/README.md), 
 
 > Unofficial, non-commercial fan project. Not affiliated with or endorsed by the BBC, Hartswood Films, CBS, Warner Bros. or the Conan Doyle Estate. Everything is written in our own words: no transcripts, scripts or images. See [NOTICE.md](NOTICE.md).
 
+> **Snapshot, not maintained.** This repo is a snapshot of The Casebook as of 23 December 2026. It is not maintained after that date: issues, pull requests and fixes may not get an answer, and nothing here will be kept up to date. Fork it and build on it freely, but check things for yourself.
+
 ## What's inside
 
 | Folder | What it is | Size |
 |---|---|---|
 | [`sherlock-casebook/`](sherlock-casebook/README.md) | BBC *Sherlock* (2010-2017), every episode including the special | 13 episode files + methods guide |
 | [`mentalist-casebook/`](mentalist-casebook/README.md) | CBS *The Mentalist* (2008-2015), all seven seasons | 151 episode files + methods guide |
-| [`crossover/`](crossover/README.md) | Sherlock and Jane in conversation, comparing methods on real cases | 4 dialogues + an AI persona prompt |
+| [`crossover/`](crossover/README.md) | Sherlock and Jane in conversation, comparing methods on real cases | 5 dialogues + an AI persona prompt |
 
 ```
 the-casebook/
@@ -39,7 +41,7 @@ the-casebook/
 └── crossover/
     ├── README.md          the dialogues and a side-by-side table
     ├── persona-prompt.md  paste into any AI to run the two detectives
-    └── dialogues/         four original conversations
+    └── dialogues/         five original conversations
 ```
 
 ## How it works
@@ -48,7 +50,7 @@ the-casebook/
 
 **2. Each casebook has a methods guide.** [Sherlock's methods](sherlock-casebook/methods.md) and [Jane's methods](mentalist-casebook/methods.md) group the recurring techniques (cold reading, elimination, the mind palace, the trap, spotting the wrong detail…) and link each one to every episode where it shows up. Both end with a list of the detective's **mistakes**, because knowing where a method fails is part of learning it.
 
-**3. The crossover makes the two methods talk.** Sherlock reasons from traces on objects; Jane reasons from how people react. Each dialogue picks a pair of cases, lets the two detectives compare how they'd handle them, and ends with a short summary and an exercise.
+**3. The crossover makes the two methods talk.** Sherlock reasons from traces on objects; Jane reasons from how people react. Each dialogue picks a pair of cases, lets the two detectives compare how they'd handle them, and ends with a short summary and an exercise. One short sample, [Devil's advocate](crossover/dialogues/05-devils-advocate.md), has them argue against a conclusion you've already reached. It's a taste only; the full interactive version is not part of this repo.
 
 **4. The persona prompt lets you continue the conversation.** Paste [persona-prompt.md](crossover/persona-prompt.md) into any AI assistant, give it a case (an episode file from here, or your own mystery), and it writes a new conversation between the two, in original words.
 

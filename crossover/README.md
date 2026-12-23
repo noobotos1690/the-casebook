@@ -14,6 +14,7 @@ These are **not** scenes from either show and they don't claim to be canon. They
 | 2 | [The trap](dialogues/02-the-trap.md) | The Lying Detective · Seeing Red | How do you make the guilty act? |
 | 3 | [The copy and the false fact](dialogues/03-the-copy-and-the-false-fact.md) | Pilot · The Abominable Bride · The Great Game | How do you spot the one thing that doesn't belong? |
 | 4 | [When we were wrong](dialogues/04-when-we-were-wrong.md) | Hounds of Baskerville · The Great Game · Strawberries and Cream II · Pink Chanel Suit | What do their mistakes teach? |
+| 5 | [Devil's advocate](dialogues/05-devils-advocate.md) | A Study in Pink · Pink Chanel Suit | What if your first conclusion is wrong? (a short sample) |
 
 ## Make your own
 
